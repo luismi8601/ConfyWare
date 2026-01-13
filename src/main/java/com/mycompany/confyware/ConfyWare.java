@@ -63,7 +63,7 @@ public class ConfyWare {
 
         List<String> categorias = dao.listarCategorias();
 
-        System.out.println("LISTA DE CATEGORIAS:");
+        System.out.println("LISTA DE CATEGORIAS1:");
         for (String categoria : categorias) {
             System.out.println("- " + categoria);
         }
